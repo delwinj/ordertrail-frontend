@@ -1,0 +1,51 @@
+:root {
+  --ink: #1c2b33;
+  --muted: #5a6b74;
+  --line: #d5dde1;
+  --accent: #0b5f73;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { padding: 14px 24px; background: var(--ink); }
+header a { color: #fff; font-weight: 650; text-decoration: none; }
+main { max-width: 1000px; margin: 0 auto; padding: 28px 24px 64px; }
+h1 { margin: 0 0 20px; font-size: 28px; }
+a { color: var(--accent); }
+main > a + h1 { margin-top: 12px; }
+
+form {
+  display: flex; flex-wrap: wrap; gap: 14px; align-items: end;
+  margin-bottom: 28px; padding-bottom: 28px; border-bottom: 1px solid var(--line);
+}
+form label { flex: 1 1 200px; font-size: 14px; color: var(--muted); }
+form .quantity { flex: 0 1 110px; }
+form .error { flex-basis: 100%; }
+input, select, button { font: inherit; padding: 8px 12px; border-radius: 6px; }
+input, select { border: 1px solid #83939b; color: var(--ink); background: #fff; }
+input { display: block; width: 100%; margin-top: 4px; }
+button { border: 1px solid var(--accent); color: #fff; background: var(--accent); cursor: pointer; }
+button:hover { background: #084a5a; }
+button:disabled { opacity: 0.6; cursor: default; }
+:focus-visible { outline: 3px solid #e0a020; outline-offset: 2px; }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; min-width: 680px; border-collapse: collapse; }
+th, td { padding: 10px 14px 10px 0; text-align: left; border-bottom: 1px solid var(--line); }
+th { font-size: 14px; font-weight: 600; color: var(--muted); }
+td { overflow-wrap: break-word; }
+td:first-child, td:last-child { white-space: nowrap; }
+.number { text-align: right; padding-right: 32px; font-variant-numeric: tabular-nums; }
+
+.status { padding: 2px 9px; border-radius: 4px; font-size: 14px; background: #e8edef; }
+.status.processing { background: #fbe9c2; }
+.status.shipped { background: #cfe6f5; }
+.status.delivered { background: #d0ecd6; }
+.status.cancelled { background: #f6d6d3; }
+
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 14px 32px; align-items: center; }
+dt { color: var(--muted); }
+dd { margin: 0; overflow-wrap: anywhere; }
+.error { margin: 0 0 16px; padding: 10px 14px; border-radius: 6px; color: #7a1a12; background: #fdeceb; }
